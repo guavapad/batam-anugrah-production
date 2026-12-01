@@ -23,15 +23,18 @@ const eventTypes = [
 
 // Ganti `image` dengan foto asli produk (rasio 4:3)
 const products = [
-  { id: 1, category: 'tenda', events: ['pameran', 'konser', 'corporate'], name: 'Tenda Roder', spec: 'Rangka aluminium, atap PVC anti-air, lebar 10–20 m, panjang bisa disambung.', capacity: '100–1.000 orang', image: '/img/tenda-roder.jpg' },
-  { id: 2, category: 'tenda', events: ['wedding', 'pribadi', 'corporate'], name: 'Tenda Sarnafil (Kerucut)', spec: 'Atap kerucut putih, tampilan elegan, cocok untuk area terbuka.', capacity: '50–300 orang', image: '/img/tenda-sarnafil.jpg' },
-  { id: 3, category: 'tenda', events: ['wedding', 'corporate'], name: 'Tenda Dekorasi VIP', spec: 'Plafon kain, list dekor, dan lampu gantung. Siap pakai untuk tamu undangan.', capacity: '100–500 orang', image: '/img/tenda-vip.jpg' },
-  { id: 4, category: 'tenda', events: ['pribadi', 'wedding'], name: 'Tenda Plafon Standard', spec: 'Tenda dengan plafon kain putih, ekonomis untuk hajatan dan acara keluarga.', capacity: '50–200 orang', image: '/img/tenda-plafon.jpg' },
-  { id: 5, category: 'tenda', events: ['wedding', 'corporate', 'pribadi'], name: 'Tenda Transparan', spec: 'Atap bening, cocok untuk acara malam hari dan suasana outdoor.', capacity: '50–250 orang', image: '/img/tenda-transparan.jpg' },
-  { id: 6, category: 'perlengkapan', events: ['pameran', 'konser', 'corporate'], name: 'AC Portable & Cooling Fan', spec: 'Pendingin ruangan untuk tenda, daya menyesuaikan luas area.', capacity: '± 30 m² per unit', image: '/img/ac-portable.jpg' },
-  { id: 7, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Panggung & Flooring', spec: 'Panggung modular dan lantai karpet/parket, tinggi dan ukuran bisa diatur.', capacity: 'Sesuai ukuran', image: '/img/panggung.jpg' },
-  { id: 8, category: 'perlengkapan', events: ['wedding', 'pribadi', 'corporate'], name: 'Kursi Futura / Chivari & Meja', spec: 'Kursi Futura (praktis) atau Chivari (elegan), meja bulat dan persegi.', capacity: 'Mulai 50 kursi', image: '/img/kursi-meja.jpg' },
-  { id: 9, category: 'perlengkapan', events: ['konser', 'wedding', 'corporate'], name: 'Sound System & Lighting', spec: 'Speaker, mixer, mic, lampu sorot, dan lampu dekor dengan operator.', capacity: 'Sesuai area acara', image: '/img/sound-lighting.jpg' },
+  { id: 1, category: 'tenda', events: ['pameran', 'konser', 'corporate'], name: 'Tenda Roder', spec: 'Rangka aluminium, atap PVC anti-air, lebar 10–20 m, panjang bisa disambung.', capacity: '100', image: 'tenda-roder.jpg' },
+  { id: 2, category: 'tenda', events: ['wedding', 'pribadi', 'corporate'], name: 'Tenda Lengkung', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: '50 orang', image: 'tenda-lengkung.jpeg' },
+  { id: 2, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Rigging dan Vidiotron', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'rigging-vidiotron.jpeg' },
+  { id: 2, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Sofa VIP', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'sofa-vip.jpg' },
+  { id: 2, category: 'tenda', events: ['pribadi', 'konser', 'corporate'], name: 'Tenda Sarnafil', spec: 'Atap kerucut, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'tenda.jpeg' },
+  // { id: 3, category: 'tenda', events: ['wedding', 'corporate'], name: 'Tenda Dekorasi VIP', spec: 'Plafon kain, list dekor, dan lampu gantung. Siap pakai untuk tamu undangan.', capacity: '100–500 orang', image: '/img/tenda-vip.jpg' },
+  // { id: 4, category: 'tenda', events: ['pribadi', 'wedding'], name: 'Tenda Plafon Standard', spec: 'Tenda dengan plafon kain putih, ekonomis untuk hajatan dan acara keluarga.', capacity: '50–200 orang', image: '/img/tenda-plafon.jpg' },
+  // { id: 5, category: 'tenda', events: ['wedding', 'corporate', 'pribadi'], name: 'Tenda Transparan', spec: 'Atap bening, cocok untuk acara malam hari dan suasana outdoor.', capacity: '50–250 orang', image: '/img/tenda-transparan.jpg' },
+  // { id: 6, category: 'perlengkapan', events: ['pameran', 'konser', 'corporate'], name: 'AC Portable & Cooling Fan', spec: 'Pendingin ruangan untuk tenda, daya menyesuaikan luas area.', capacity: '± 30 m² per unit', image: '/img/ac-portable.jpg' },
+  // { id: 7, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Panggung & Flooring', spec: 'Panggung modular dan lantai karpet/parket, tinggi dan ukuran bisa diatur.', capacity: 'Sesuai ukuran', image: 'rigging-vidiotron.jpeg' },
+  // { id: 8, category: 'perlengkapan', events: ['wedding', 'pribadi', 'corporate'], name: 'Kursi Futura / Chivari & Meja', spec: 'Kursi Futura (praktis) atau Chivari (elegan), meja bulat dan persegi.', capacity: 'Mulai 50 kursi', image: '/img/kursi-meja.jpg' },
+  // { id: 9, category: 'perlengkapan', events: ['konser', 'wedding', 'corporate'], name: 'Sound System & Lighting', spec: 'Speaker, mixer, mic, lampu sorot, dan lampu dekor dengan operator.', capacity: 'Sesuai area acara', image: '/img/sound-lighting.jpg' },
 ]
 
 const activeCategory = ref('semua')
@@ -53,6 +56,11 @@ const resetFilter = () => {
 const quoteLink = (p) => {
   const text = `Halo EventTenda ID, saya ingin meminta penawaran untuk ${p.name}. Tanggal acara: ... Lokasi: ... Perkiraan tamu: ...`
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`
+}
+
+const getAssetUrl = (fileName) => {
+  console.log('masuk ini', fileName)
+  return new URL(`../assets/${fileName}`, import.meta.url).href
 }
 </script>
 
@@ -115,7 +123,10 @@ const quoteLink = (p) => {
           :key="p.id"
           class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white"
         >
-          <div class="flex aspect-[4/3] items-center justify-center bg-gradient-to-br from-[#2B2D31] to-[#4a4d55] px-4 text-center text-sm text-white/70">Foto {{ p.name }}</div>
+          <div
+            class="flex aspect-square items-center justify-center overflow-hidden bg-gradient-to-br from-[#2B2D31] to-[#4a4d55] text-sm text-white/70">
+            <img :src="getAssetUrl(p.image)" :alt="p.name || 'Foto produk'" class="h-full w-full object-cover" />
+          </div>
 
           <div class="flex flex-1 flex-col p-5">
             <h3 class="text-lg font-semibold text-[#2B2D31]">{{ p.name }}</h3>
