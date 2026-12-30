@@ -23,10 +23,10 @@ const eventTypes = [
 
 // Ganti `image` dengan foto asli produk (rasio 4:3)
 const products = [
-  { id: 1, category: 'tenda', events: ['pameran', 'konser', 'corporate'], name: 'Tenda Roder', spec: 'Rangka aluminium, atap PVC anti-air, lebar 10–20 m, panjang bisa disambung.', capacity: '100', image: 'tenda-roder.jpg' },
+  { id: 1, category: 'tenda', events: ['pameran', 'konser', 'corporate'], name: 'Tenda Roder', spec: 'Rangka aluminium, atap PVC anti-air, panjang bisa disambung.', capacity: '100', image: 'tenda-roder.jpg' },
   { id: 2, category: 'tenda', events: ['wedding', 'pribadi', 'corporate'], name: 'Tenda Lengkung', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: '50 orang', image: 'tenda-lengkung.jpeg' },
   { id: 2, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Rigging dan Vidiotron', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'rigging-vidiotron.jpeg' },
-  { id: 2, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Sofa VIP', spec: 'Atap Lengkung, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'sofa-vip.jpg' },
+  { id: 2, category: 'perlengkapan', events: ['wedding', 'konser', 'corporate'], name: 'Sofa VIP', spec: 'Sofa single seater kulit sintetis hitam empuk dan elegan, cocok untuk tamu VIP acara resmi maupun resepsi. Dapat dipadukan dengan meja VIP.', capacity: 'Sesuai Gambar', image: 'sofa-vip.jpg' },
   { id: 2, category: 'tenda', events: ['pribadi', 'konser', 'corporate'], name: 'Tenda Sarnafil', spec: 'Atap kerucut, tampilan elegan, cocok untuk area terbuka.', capacity: 'Sesuai Gambar', image: 'tenda.jpeg' },
   // { id: 3, category: 'tenda', events: ['wedding', 'corporate'], name: 'Tenda Dekorasi VIP', spec: 'Plafon kain, list dekor, dan lampu gantung. Siap pakai untuk tamu undangan.', capacity: '100–500 orang', image: '/img/tenda-vip.jpg' },
   // { id: 4, category: 'tenda', events: ['pribadi', 'wedding'], name: 'Tenda Plafon Standard', spec: 'Tenda dengan plafon kain putih, ekonomis untuk hajatan dan acara keluarga.', capacity: '50–200 orang', image: '/img/tenda-plafon.jpg' },

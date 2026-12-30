@@ -24,8 +24,10 @@ const socials = [['Instagram','https://instagram.com'],['TikTok','https://tiktok
       <div>
         <h2 class="font-serif text-2xl">{{ site.name }}</h2>
         <nav class="mt-4 grid grid-cols-2 gap-2 text-sm text-white/70" aria-label="Menu footer">
-          <a href="#katalog" class="hover:text-gold">Katalog Tenda</a><a href="#paket" class="hover:text-gold">Paket Sewa</a>
-          <a href="#galeri" class="hover:text-gold">Galeri</a><a href="#kontak" class="hover:text-gold">Kontak</a>
+          <a href="#katalog" class="hover:text-gold">Katalog Tenda</a>
+          <!-- <a href="#paket" class="hover:text-gold">Paket Sewa</a> -->
+          <!-- <a href="#galeri" class="hover:text-gold">Galeri</a> -->
+          <a href="#kontak" class="hover:text-gold">Kontak</a>
         </nav>
         <div class="mt-6 flex gap-4 text-sm">
           <a v-for="s in socials" :key="s[0]" :href="s[1]" target="_blank" rel="noopener" class="text-gold hover:underline">{{ s[0] }}</a>
